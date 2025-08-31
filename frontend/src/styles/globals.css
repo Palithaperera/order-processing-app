@@ -1,0 +1,46 @@
+:root {
+    --pad: 12px;
+}
+
+body {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    margin: 0;
+}
+
+.container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: var(--pad);
+}
+
+.card {
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: var(--pad);
+    margin-bottom: var(--pad);
+}
+
+.row {
+    display: flex;
+    gap: var(--pad);
+    align-items: center;
+}
+
+label {
+    min-width: 140px;
+    display: inline-block;
+}
+
+button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+input,
+select {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
